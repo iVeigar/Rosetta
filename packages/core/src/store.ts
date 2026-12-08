@@ -452,8 +452,8 @@ export class TranslationFileStore {
 			}
 		}
 
-		const nested = unflatten(flat, this.keyOrders.get(filePath));
-
+		//const nested = unflatten(flat, this.keyOrders.get(filePath));
+		const nested = flat
 		this.keyOrders.set(filePath, Object.keys(flat));
 
 		const format = this.fileFormats.get(filePath) ?? {
