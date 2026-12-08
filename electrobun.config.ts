@@ -43,7 +43,7 @@ export default {
 	app: {
 		name: "Rosetta",
 		identifier: "dev.rosetta.i18n",
-		version: "1.0.1",
+		version: "1.0.2",
 	},
 	release: {
 		baseUrl: "https://github.com/TerraQuanTech/rosetta/releases",
